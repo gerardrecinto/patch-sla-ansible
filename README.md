@@ -1,5 +1,7 @@
 # patch-sla-ansible
 
+**Live site:** [https://gerardrecinto.github.io/patch-sla-ansible/](https://gerardrecinto.github.io/patch-sla-ansible/)
+
 Security patching with Ansible that checks itself against a remediation window, for hosts that cannot be patched in the middle of a run (lab, control, and real-time systems).
 
 - `patchsla/sla.py`: reads findings (detected and patched times) and reports which are open, breached, or late against an SLA. Critical is 48 hours. Exits 1 on a breach, so a pipeline can fail on it.
